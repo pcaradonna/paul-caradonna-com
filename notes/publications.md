@@ -15,6 +15,9 @@ TBD which site hosts this (paul-caradonna.com more likely as the academic site).
 ## In Revision
 - Protocol to increase accuracy and fidelity of metagenomic barcoding using Angiosperms353: a case study using pollen loads from wild bumble bees. Benkendorf, R., E. Woodworth, P.J. CaraDonna, J.E. Ogilvie, S. Taddeo, J. Fant.
 
+## 2026
+- Slow ecology. Dorian, N.N., D.T. Simpson, K.N. Althaus, P.J. CaraDonna. *Frontiers in Ecology and the Environment*. e70077.
+
 ## 2025
 - Setting goals for pollinator gardens. Dorian, N.N., M. Murphey, A. Iler, P.J. CaraDonna. *Conservation Biology*
 - Fitness consequences of non-native floral resource use for subalpine solitary bees: evidence of an ecological trap? Cahill, C.M., P.J. CaraDonna, J.R.K. Forrest. *Oikos*. e11151.

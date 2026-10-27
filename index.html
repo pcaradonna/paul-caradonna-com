@@ -1355,6 +1355,17 @@ const papers = [
     doi: "https://doi.org/10.64898/2026.05.20.726591",
     pdf: "pdfs/iler-caradonna-petry-2026-biorxiv.pdf",
     tags: ["demography", "community", "phenology"]
+  },
+  {
+    id: 54,
+    title: "Slow ecology",
+    short: "Dorian, Simpson, Althaus, CaraDonna",
+    year: 2026,
+    journal: "Frontiers in Ecology and the Environment",
+    citation: "Dorian, N.N., D.T. Simpson, K.N. Althaus, P.J. CaraDonna. Slow ecology. Frontiers in Ecology and the Environment. e70077.",
+    doi: "https://doi.org/10.1002/fee.70077",
+    pdf: "pdfs/dorian-simpson-althaus-caradonna-2026-fee.pdf",
+    tags: []
   }
 ];
 
@@ -1410,6 +1421,7 @@ const paperTags = {
   47: ['plant', 'pollination', 'interactions', 'community'],
   48: ['population', 'phenology', 'environmental change'],
   49: ['plant', 'pollination', 'population', 'interactions', 'environmental change'],
+  54: ['creative inquiry', 'animal', 'pollination'],
 };
 papers.forEach(p => { if (paperTags[p.id] !== undefined) p.tags = paperTags[p.id]; });
 
