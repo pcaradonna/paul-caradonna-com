@@ -118,7 +118,7 @@
       gap: 0;
       padding: 0.3rem 0.85rem 0.35rem;
       background: rgba(0, 0, 0, 0.92);
-      border: 1px solid #2a2a2a;
+      border: 1px solid #555;
       z-index: 19;
     }
 
@@ -131,7 +131,7 @@
       font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
       font-size: 0.72rem;
       letter-spacing: 0.06em;
-      color: #666;
+      color: #aaa;
       background: none;
       border: none;
       cursor: pointer;
@@ -141,8 +141,8 @@
       white-space: nowrap;
     }
 
-    .tab-sub-btn:hover { color: #ccc; }
-    .tab-sub-btn.active { color: #ddd; }
+    .tab-sub-btn:hover { color: #eee; }
+    .tab-sub-btn.active { color: #fff; }
 
     /* full-width bar when overview or publication index is active */
     .tab-sub.expanded {
@@ -667,10 +667,11 @@
         gap: 1.2rem;
         padding: 0.3rem 1rem 0.35rem;
         border: none;
-        border-bottom: 1px solid #2a2a2a;
+        border-bottom: 1px solid #555;
         background: rgba(0,0,0,0.92);
+        z-index: 25;
       }
-      .tab-sub-btn { font-size: 0.65rem; }
+      .tab-sub-btn { font-size: 0.65rem; touch-action: manipulation; }
 
       /* Push content below the fixed sub-tab bar (~7rem total from top) */
       #overview-panel { padding: 7rem 1.2rem 4rem; }
@@ -1541,6 +1542,14 @@ const simulation = d3.forceSimulation(nodes)
   .force('x', d3.forceX(d => d.tx).strength(0.06))
   .force('y', d3.forceY(d => d.ty).strength(0.06))
   .force('collide', d3.forceCollide(CARD_R).strength(0.7))
+  .force('jitter', () => {
+    for (const n of nodes) {
+      if (Math.random() < 0.004) {
+        n.vx += (Math.random() - 0.5) * 2.5;
+        n.vy += (Math.random() - 0.5) * 2.5;
+      }
+    }
+  })
   .force('avoidUI', () => {
     // Hard-wall repulsion — NOT scaled by alpha so it works at steady state too
     for (const n of nodes) {
@@ -1563,7 +1572,7 @@ const simulation = d3.forceSimulation(nodes)
   .alphaDecay(0.04)
   .alphaMin(0.001)
   .alphaTarget(0.008)
-  .velocityDecay(0.88)
+  .velocityDecay(0.92)
   .on('tick', tick);
 
 function updatePositions() {
